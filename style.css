@@ -1372,3 +1372,302 @@ html, body {
         transform: none;
     }
 }
+/* ========== MOBILE EMERGENCY FIXES ========== */
+@media (max-width: 768px) {
+    /* Fix viewport and overflow */
+    html, body {
+        width: 100vw;
+        overflow-x: hidden;
+        position: relative;
+    }
+    
+    /* Fix hero section and name display */
+    .hero {
+        min-height: 100vh;
+        height: auto;
+        padding: 4rem 1rem 2rem 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .hero-content {
+        width: 100%;
+        max-width: 100vw;
+        padding: 0 1rem;
+    }
+    
+    /* Fix name display - Harshita */
+    .glitch-text {
+        font-size: 2.8rem !important;
+        word-wrap: break-word;
+        line-height: 1.1;
+        margin: 0 auto;
+        text-align: center;
+        display: block;
+        width: 100%;
+    }
+    
+    .glitch-text[data-text="HARSHITA"] {
+        font-size: 2.5rem !important;
+        letter-spacing: 1px;
+    }
+    
+    /* Fix title container */
+    .title-container {
+        font-size: 1.1rem;
+        margin: 1.5rem 0;
+        text-align: center;
+        width: 100%;
+        overflow: hidden;
+    }
+    
+    /* Fix floating tech orbs */
+    .floating-tech {
+        display: flex;
+        justify-content: center;
+        gap: 0.8rem;
+        margin: 2rem auto;
+        flex-wrap: wrap;
+        max-width: 100%;
+    }
+    
+    .tech-orb {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+    
+    /* Fix navigation */
+    .quantum-nav {
+        top: 1rem;
+        right: 1rem;
+        z-index: 1000;
+    }
+    
+    /* Fix projects section */
+    .projects {
+        padding: 3rem 0.5rem;
+    }
+    
+    .quantum-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 0.5rem;
+        width: 100%;
+        max-width: 100vw;
+        margin: 0 auto;
+    }
+    
+    .quantum-data-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 1.2rem;
+        box-sizing: border-box;
+    }
+    
+    .project-icon {
+        font-size: 1.8rem;
+    }
+    
+    .quantum-data-card h3 {
+        font-size: 1.3rem;
+        word-wrap: break-word;
+    }
+    
+    .quantum-data-card p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    
+    .tech-tags {
+        gap: 0.4rem;
+    }
+    
+    .tech-tag {
+        font-size: 0.7rem;
+        padding: 0.2rem 0.5rem;
+    }
+    
+    /* Fix skills section */
+    .skills {
+        padding: 3rem 0.5rem;
+    }
+    
+    .matrix-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 0 0.5rem;
+        width: 100%;
+    }
+    
+    .skill-node {
+        padding: 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    /* FIX CONTACT SECTION - Complete overhaul */
+    .contact {
+        padding: 3rem 0.5rem;
+        min-height: 50vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .contact-matrix {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1rem 0;
+        width: 100%;
+    }
+    
+    .contact-node {
+        width: 280px !important;
+        height: 80px !important;
+        flex-direction: row !important;
+        padding: 1rem 1.5rem !important;
+        justify-content: flex-start !important;
+        gap: 1rem;
+        margin: 0 auto;
+    }
+    
+    .contact-icon {
+        font-size: 1.5rem;
+        margin: 0 !important;
+        flex-shrink: 0;
+    }
+    
+    .contact-node span {
+        font-size: 1rem;
+        margin: 0 !important;
+        flex-shrink: 0;
+    }
+    
+    .contact-url {
+        display: none; /* Hide on mobile for now */
+    }
+    
+    /* Fix timeline */
+    .story {
+        padding: 3rem 0.5rem;
+    }
+    
+    .neural-timeline {
+        padding: 0 0.5rem;
+        width: 100%;
+    }
+    
+    .neural-timeline::before {
+        left: 15px;
+    }
+    
+    .timeline-node {
+        width: calc(100% - 40px);
+        margin-left: 40px !important;
+        padding: 1.2rem;
+    }
+    
+    .timeline-node::before {
+        left: -25px !important;
+        width: 12px;
+        height: 12px;
+    }
+    
+    /* Fix theme toggle */
+    .theme-toggle {
+        bottom: 1rem;
+        right: 1rem;
+        padding: 0.5rem 0.8rem;
+    }
+    
+    .toggle-label {
+        font-size: 0.7rem;
+    }
+    
+    /* Ensure all content fits */
+    section {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        width: 100vw;
+        max-width: 100vw;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+    
+    .container {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        width: 100%;
+    }
+    
+    /* Fix matrix binary text */
+    .matrix-binary {
+        font-size: 0.6rem;
+        word-break: break-all;
+        padding: 0 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Extra small device fixes */
+    .glitch-text[data-text="HARSHITA"] {
+        font-size: 2.2rem !important;
+    }
+    
+    .title-container {
+        font-size: 1rem;
+    }
+    
+    .quantum-data-card {
+        padding: 1rem;
+    }
+    
+    .contact-node {
+        width: 250px !important;
+        height: 70px !important;
+        padding: 0.8rem 1.2rem !important;
+    }
+    
+    .contact-icon {
+        font-size: 1.3rem;
+    }
+    
+    .contact-node span {
+        font-size: 0.9rem;
+    }
+}
+
+/* Fix for very small screens */
+@media (max-width: 360px) {
+    .glitch-text[data-text="HARSHITA"] {
+        font-size: 2rem !important;
+    }
+    
+    .title-container {
+        font-size: 0.9rem;
+    }
+    
+    .contact-node {
+        width: 220px !important;
+        height: 65px !important;
+        padding: 0.7rem 1rem !important;
+    }
+}
+
+/* Ensure viewport meta tag is working */
+@media (max-width: 768px) {
+    /* Force mobile viewport */
+    .hero,
+    .projects,
+    .skills,
+    .story,
+    .contact {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+}
